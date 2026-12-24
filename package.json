@@ -1,0 +1,8 @@
+{
+  "name": "scaled-stack-course",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "engines": {
+    "node": ">=26"
+  }
+}
