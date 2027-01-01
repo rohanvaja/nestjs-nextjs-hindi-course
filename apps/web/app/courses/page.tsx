@@ -11,7 +11,7 @@ export default function CoursesPage() {
             <Link href={`/courses/${course.id}`}>{course.title}</Link>
           </h2>
           <p className="mt-2 text-sm text-foreground/60">{course.level}</p>
-          <EnrollButton />
+          <EnrollButton title={course.title} />
         </li>
       ))}
     </ul>
